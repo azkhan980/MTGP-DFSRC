@@ -1,4 +1,4 @@
-# 🧬 MTGP-DFSRC: Multitask Genetic Programming for Dynamic Feature Selection & Rule Construction
+# 🧬 MTGP-DFSRC: Multitask Genetic Programming for Dynamic Feature Selection and Rule Construction in Imbalanced Environments
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/downloads/)
 [![Framework: DEAP](https://img.shields.io/badge/framework-DEAP-orange.svg)](https://github.com/DEAP/deap)
@@ -83,8 +83,3 @@ MTGP-DFSRC-Multitask-Genetic-Programming/
 | **Research Interests** | Genetic Programming, Evolutionary Multitask Learning, Feature Selection, Explainable AI (XAI), Class Imbalance |
 | **GitHub Repository** | [azkhan980/MTGP-DFSRC](https://github.com/azkhan980/MTGP-DFSRC-Multitask-Genetic-Programming) |
 | **Email Contact** | [azkhan980@gmail.com](mailto:azkhan980@gmail.com) |
-
----
-
-## 📜 License
-This project is open-sourced under the [MIT License](LICENSE).
