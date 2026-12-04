@@ -1,20 +1,53 @@
-# MTGP-DFSRC: Multitask Genetic Programming for Dynamic Feature Selection & Rule Construction
+===================================================================
+MTGP-DFSRC: MULTITASK GENETIC PROGRAMMING FOR DYNAMIC FEATURE 
+SELECTION & RULE CONSTRUCTION IN IMBALANCED ENVIRONMENTS
+===================================================================
 
-Official repository for **MTGP-DFSRC** (Multitask Genetic Programming for Dynamic Feature Selection and Rule Construction in Imbalanced Environments).
+Official repository for MTGP-DFSRC.
 
-## 📌 Features
-- **Dual-Chromosomal Encoding:** Binary feature selection mask + syntax tree.
-- **Multifactorial Knowledge Transfer:** Assortative mating and cross-task building block exchange.
-- **Multi-Objective Evaluation:** Pareto fitness combining $F_\beta$ recall optimization, feature parsimony, and parsimony tree-depth penalties.
+-------------------------------------------------------------------
+FEATURES
+-------------------------------------------------------------------
+- Dual-Chromosomal Encoding: Binary feature selection mask + syntax tree.
+- Multifactorial Knowledge Transfer: Assortative mating and cross-task 
+  building block exchange.
+- Multi-Objective Evaluation: Pareto fitness combining F-beta recall 
+  optimization, feature parsimony, and tree-depth penalties.
 
-## 🚀 Quick Start
-```bash
+
+-------------------------------------------------------------------
+QUICK START: GOOGLE COLAB EXECUTION
+-------------------------------------------------------------------
+Open https://colab.research.google.com and click "+ New notebook".
+
+Cell 1 (Setup Environment & Clone Repository):
+!pip install -q deap numpy scikit-learn pandas matplotlib
+!git clone https://github.com/azkhan980/MTGP-DFSRC-Multitask-Genetic-Programming.git
+%cd MTGP-DFSRC-Multitask-Genetic-Programming
+
+Cell 2 (Run Evolutionary Search Experiment):
+!python main.py
+
+
+-------------------------------------------------------------------
+QUICK START: LOCAL TERMINAL / COMMAND PROMPT EXECUTION
+-------------------------------------------------------------------
+Step 1: Clone Repository
+git clone https://github.com/azkhan980/MTGP-DFSRC-Multitask-Genetic-Programming.git
+cd MTGP-DFSRC-Multitask-Genetic-Programming
+
+Step 2: Install Dependencies
 pip install -r requirements.txt
-python main.py
-```
 
-## 📄 Author
-**Azeem Ahmed Khan**  
-*Department of Computer Science / CDSAI*  
-*MSc Data Science, University of East London*  
-*Email: azkhan980@gmail.com*
+Step 3: Run Script
+python main.py
+
+
+-------------------------------------------------------------------
+AUTHOR INFORMATION
+-------------------------------------------------------------------
+Azeem Ahmed Khan  
+Department of Computer Science / CDSAI  
+MSc Data Science, University of East London  
+Email: azkhan980@gmail.com
+===================================================================
