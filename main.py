@@ -1,10 +1,10 @@
 import random
 import numpy as np
 from deap import base, creator, tools, gp
-from src.dual_chromosome import create_primitives, init_dual_individual
-from src.fitness import evaluate_mtgp
-from src.operators import multifactorial_crossover, dual_mutation
-from benchmarks.data_generator import generate_dynamic_tasks
+from dual_chromosome import create_primitives, init_dual_individual
+from fitness import evaluate_mtgp
+from operators import multifactorial_crossover, dual_mutation
+from data_generator import generate_dynamic_tasks
 
 if not hasattr(creator, "FitnessMax"):
     creator.create("FitnessMax", base.Fitness, weights=(1.0,))
@@ -100,4 +100,3 @@ def run_experiment():
 
 if __name__ == "__main__":
     run_experiment()
-    
