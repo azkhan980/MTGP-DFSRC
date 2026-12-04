@@ -21,11 +21,13 @@ QUICK START: GOOGLE COLAB EXECUTION
 Open https://colab.research.google.com and click "+ New notebook".
 
 Cell 1 (Setup Environment & Clone Repository):
+
 !pip install -q deap numpy scikit-learn pandas matplotlib
 !git clone https://github.com/azkhan980/MTGP-DFSRC-Multitask-Genetic-Programming.git
 %cd MTGP-DFSRC-Multitask-Genetic-Programming
 
 Cell 2 (Run Evolutionary Search Experiment):
+
 !python main.py
 
 
