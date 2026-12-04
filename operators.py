@@ -18,12 +18,17 @@ def multifactorial_crossover(ind1, ind2, rmp=0.30):
     return ind1, ind2
 
 def dual_mutation(individual, pset, expr_mut_prob=0.2, mask_flip_prob=0.05):
-    """Mutates both feature mask and syntax sub-trees."""
+    """Mutates both feature mask and syntax sub-trees cleanly."""
+    # 1. Feature Mask Mutation (Bit Flip)
     for i in range(len(individual.mask)):
         if random.random() < mask_flip_prob:
             individual.mask[i] = 1 - individual.mask[i]
             
+    # 2. Subtree Mutation compatible with DEAP's typed GP generator
     if random.random() < expr_mut_prob:
-        individual, = gp.mutUniform(individual, expr=gp.genFull, pset=pset, min_=1, max_=3)
+        def gen_expr(pset, type_=None):
+            return gp.genFull(pset, min_=1, max_=3, type_=type_)
+        individual, = gp.mutUniform(individual, expr=gen_expr, pset=pset)
         
     return individual,
+    
