@@ -28,7 +28,7 @@ Cell 1 (Setup Environment & Clone Repository):
 
 Cell 2 (Run Evolutionary Search Experiment):
 
-!python main.py
+<code>!python main.py</code>
 
 
 -------------------------------------------------------------------
