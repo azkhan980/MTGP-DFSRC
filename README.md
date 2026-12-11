@@ -28,8 +28,8 @@ The fitness is a **weighted sum** (a single scalar `J`), not a Pareto ranking. P
 ## Install
 
 ```bash
-git clone https://github.com/azkhan980/MTGP-DFSRC-Multitask-Genetic-Programming.git
-cd MTGP-DFSRC-Multitask-Genetic-Programming
+git clone https://github.com/azkhan980/MTGP-DFSRC.git
+cd MTGP-DFSRC
 pip install -r requirements.txt
 python -m pytest tests          # 15 tests, a few seconds
 ```
