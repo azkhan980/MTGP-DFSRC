@@ -1,6 +1,6 @@
 # MTGP-DFSRC
 
-**Multitask Genetic Programming for Dynamic Feature Selection and Rule Construction in Imbalanced Environments**
+**Multitask Genetic Programming for Feature Selection and Rule Construction on Imbalanced Data Streams**
 
 Reference implementation and experiment pipeline for the MTGP-DFSRC paper (Azeem Ahmed Khan, MSc Data Science, University of East London).
 
